@@ -3,7 +3,7 @@ import sitemap from '@astrojs/sitemap'
 import { defineConfig } from 'astro/config'
 
 export default defineConfig({
-  site: process.env.SITE_URL ?? 'https://dayfold.vercel.app',
+  site: process.env.SITE_URL ?? 'https://dayfold-site.vercel.app',
   integrations: [
     react(),
     sitemap({

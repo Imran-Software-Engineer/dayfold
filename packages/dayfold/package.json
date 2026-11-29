@@ -1,6 +1,6 @@
 {
   "name": "dayfold",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Headless, accessible, tiny date picker for any framework. Hijri, Persian and every Intl calendar built in — zero dependencies.",
   "license": "MIT",
   "author": {
@@ -15,7 +15,7 @@
   "bugs": {
     "url": "https://github.com/Imran-Software-Engineer/dayfold/issues"
   },
-  "homepage": "https://dayfold.vercel.app",
+  "homepage": "https://dayfold-site.vercel.app",
   "type": "module",
   "sideEffects": [
     "*.css"

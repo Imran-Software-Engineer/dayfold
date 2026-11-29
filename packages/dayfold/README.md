@@ -9,7 +9,7 @@
 
 dayfold handles the hard parts of a date picker — calendar math, keyboard navigation, ARIA, focus management, screen-reader announcements — and lets you render any markup with any styling. If you'd rather not build the markup, an optional ready-made `<DateField>` is included.
 
-**[Live demos & docs](https://dayfold.vercel.app)** · [API reference](https://dayfold.vercel.app/docs/) · [العربية](https://dayfold.vercel.app/ar/) · [GitHub](https://github.com/Imran-Software-Engineer/dayfold)
+**[Live demos & docs](https://dayfold-site.vercel.app)** · [API reference](https://dayfold-site.vercel.app/docs/) · [العربية](https://dayfold-site.vercel.app/ar/) · [GitHub](https://github.com/Imran-Software-Engineer/dayfold)
 
 ---
 
