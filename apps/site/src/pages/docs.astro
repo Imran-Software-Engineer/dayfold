@@ -355,6 +355,7 @@ useDatePicker({
       <p class="callout">You still own the rest of the page: give the input a visible label (<code>getLabelProps()</code>), keep your colours at 4.5:1 contrast and your day buttons at least 24×24 px (44 px recommended).</p>
 
       <h2 id="calendars">Calendars & locales</h2>
+      <p><a href="/react-hijri-date-picker/">React Hijri Date Picker with Arabic RTL</a> shows how to switch calendars while preserving the selected day.</p>
       <p><code>calendar</code> accepts any Unicode calendar id your runtime supports. Month boundaries are derived from <code>Intl.DateTimeFormat</code>, so the Hijri calendar matches the official Umm al-Qura tables shipped in ICU.</p>
       <Code lang="ts" themes={themes} code={`// Hijri with Gregorian underneath; digits, direction and week start come from the locale
 useDatePicker({ locale: 'ar-SA', calendar: 'islamic-umalqura', secondaryCalendar: 'gregory' })

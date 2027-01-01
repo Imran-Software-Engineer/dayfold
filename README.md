@@ -11,6 +11,8 @@ dayfold handles the hard parts of a date picker — calendar math, keyboard navi
 
 **[Live demos & docs](https://dayfold-site.vercel.app)** · [API reference](https://dayfold-site.vercel.app/docs/) · [العربية](https://dayfold-site.vercel.app/ar/) · [GitHub](https://github.com/Imran-Software-Engineer/dayfold)
 
+[React Hijri Date Picker with Arabic RTL](https://dayfold-site.vercel.app/react-hijri-date-picker/) — switch between Umm al-Qura and Gregorian dates in one form.
+
 ---
 
 ## Contents

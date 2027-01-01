@@ -83,6 +83,7 @@ const tabs = [
           <CopyButton client:idle text="npm i dayfold" label={d.copy} done={d.copied} />
         </div>
         <p><a class="cta" href="/docs/">{d.readDocs} <span aria-hidden="true">{lang === 'ar' ? '←' : '→'}</span></a></p>
+        <p><a href="/react-hijri-date-picker/" hreflang="en">{lang === "ar" ? "منتقي التاريخ الهجري في React (بالإنجليزية)" : "React Hijri Date Picker with Arabic RTL"}</a></p>
       </div>
       <Hero client:load lang={lang} />
     </section>
