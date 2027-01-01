@@ -1,0 +1,57 @@
+---
+import { Code } from 'astro:components'
+import CopyButton from '../components/CopyButton'
+import Header from '../components/Header.astro'
+import HijriForm from '../components/HijriForm'
+import source from '../components/HijriForm.tsx?raw'
+import Base from '../layouts/Base.astro'
+
+const title = 'React Hijri Date Picker with Arabic RTL'
+const path = '/react-hijri-date-picker/'
+const themes = { light: 'github-light-high-contrast', dark: 'github-dark-high-contrast' } as const
+---
+
+<Base lang="en" path={path} title={title}
+  description="Try Dayfold’s Arabic RTL date picker in React. Switch between Hijri (Umm al-Qura) and Gregorian dates, keep one ISO form value and copy the TypeScript example.">
+  <Header lang="en" path={path} />
+  <main id="main">
+    <div class="prose">
+    <h1>{title}</h1>
+    <p>Choose an appointment date, then switch from Hijri (Umm al-Qura) to Gregorian.
+      The field shows the same day in the new calendar. The ISO date below it stays the same.</p>
+    </div>
+    <div class="fd fd-field"><HijriForm client:load /></div>
+    <div class="prose">
+    <p>Use the first menu to switch calendars. With the calendar button focused, press
+      Enter to open the grid, move with the arrow keys and press Enter to select a day.</p>
+    <h2>Install Dayfold</h2>
+    <p>Run this in your React project, then save the example as <code>HijriForm.tsx</code>
+      and render <code>&lt;HijriForm /&gt;</code>.</p>
+    <Code code="npm install dayfold" lang="bash" themes={themes} />
+    <div class="filename">HijriForm.tsx <CopyButton client:load text={source} label="Copy code" done="Copied" /></div>
+    <Code code={source} lang="tsx" themes={themes} />
+    <h2>One date for both calendars</h2>
+    <p>React keeps the selected day in <code>date</code>. Changing the field’s key resets
+      its display for the new calendar. Dayfold writes the controlled value to a hidden
+      input named <code>appointment</code> as a Gregorian <code>YYYY-MM-DD</code> string.
+      The demo prevents submission so you can experiment locally.</p>
+    <p><code>dir="rtl"</code> sets the form direction. The <code>ar-SA</code> locale formats
+      dates, and the Arabic labels translate controls and screen reader announcements.</p>
+    <p>Explore the <a href="/docs/#date-field">DateField props</a>,
+      <a href="/docs/#keyboard">keyboard shortcuts</a> and <a href="/ar/" lang="ar">الأمثلة العربية</a>.</p>
+    </div>
+  </main>
+</Base>
+
+<style>
+  main { max-width: 820px; width: calc(100% - 32px); margin: 48px auto; }
+  .fd { margin-block: 24px; padding: clamp(12px, 3vw, 24px); }
+  .fd :global(form) { display: grid; gap: 16px; min-width: 0; }
+  .fd :global(label > select) { font: inherit; padding: 6px; }
+  .fd :global(.dayfold-field) { --dayfold-day-size: min(40px, calc((100vw - 112px) / 7)); }
+  .fd :global(.dayfold-popover) { width: min(340px, calc(100vw - 32px)); }
+  @media (max-width: 430px) {
+    .fd :global(.dayfold-popover) { inset-inline-start: 50%; transform: translateX(50%); }
+  }
+  .filename { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+</style>
